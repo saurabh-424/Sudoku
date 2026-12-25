@@ -1,1 +1,1 @@
-# suduku
+# Sudoku
